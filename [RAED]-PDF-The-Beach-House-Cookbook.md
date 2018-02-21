@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1250130441"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/617zUzFzA0L.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Mary Kay Andrews</p><p>Pages : 272 pages</p><p>Publisher : St. Martin s Press 2017-05-02</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1250130441"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">You don’t have to own a beach house to enjoy Mary Kay Andrews’ recipes. All you need is an appetite for delicious, casual dishes, cooked with the best fresh, local ingredients and presented with the breezy flair that make Mary Kay Andrews’ novels a summertime favorite at the beach. From an early spring dinner of cherry balsamic-glazed pork medallions and bacon-kissed Brussels sprouts to Fourth of July buttermilk-brined fried chicken, potato salad, and pudding parfaits to her New Year’s Day Open House menu of roast oysters, home-cured gravlax, grits n’ greens casserole, and lemon-cream cheese pound cake, this cookbook will supply ideas for menus and recipes designed to put you in a permanently carefree, coastal state of mind all year long.</blockquote>
+</blockquote>
