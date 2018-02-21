@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=0375710515"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51ITGr6aPKL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Mireille Guiliano</p><p>Pages : 304 pages</p><p>Publisher : Vintage 2007-12-26</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=0375710515"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">The #1 national bestseller that launched a fabulous French Revolution about how to approach healthy living: the ultimate non-diet book—now with more recipes.  French women don’t get fat, even though they enjoy bread and pastry, wine, and regular three-course meals. Unlocking the simple secrets of this “French paradox??—how they enjoy food while staying slim and healthy—Mireille Guiliano gives us a charming, inspiring take on health and eating for our times. For anyone who has slipped out of her Zone, missed the flight to South Beach, or accidentally let a carb pass her lips, here is a positive way to stay trim, a culture’s most precious secrets recast for the twenty-first century. A life of wine, bread—even chocolate—without girth or guilt? Pourquoi pas?</blockquote>
+</blockquote>
