@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1607740540"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/616F6INQu%2BL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Charles Phan</p><p>Pages : 288 pages</p><p>Publisher : Ten Speed Press 2014-10-07</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1607740540"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">The long-awaited cookbook featuring 100 recipes from James Beard award-winning chef Charles Phan’s beloved San Francisco Vietnamese restaurant, The Slanted Door. Award-winning chef and restaurateur Charles Phan opened The Slanted Door in San Francisco in 1995, inspired by the food of his native Vietnam. Since then, The Slanted Door has grown into a world-class dining destination, and its accessible, modern take on classic Vietnamese dishes is beloved by diners, chefs, and critics alike. The Slanted Door is a love letter to the restaurant, its people, and its food. Featuring stories in addition to its most iconic recipes, The Slanted Door both celebrates a culinary institution and allows home cooks to recreate its excellence.</blockquote>
+</blockquote>
