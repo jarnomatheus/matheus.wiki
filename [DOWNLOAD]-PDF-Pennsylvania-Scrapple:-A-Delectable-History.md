@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1540227049"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51Uy1c5uLhL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p></p>&nbsp;
+<a href="http://themostbooks.club/?book=1540227049"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">An essential food in Mid-Atlantic kitchens for hundreds of years, scrapple is the often-overlooked king of breakfast meats. Developed by German settlers of Pennsylvania, the slow food byproduct was created to avoid waste in the day s butchering. Pork trimmings were stewed until tender, ground like sausage and blended with the originating broth, cornmeal and buckwheat flour. Crispy slabs of scrapple sustained regional ancestors through frigid winter months and hard-worked harvests. Today, companies such as Habbersett and Rapa still produce scrapple as new generations of chefs create exciting ways to eat the staple. Join author Amy Strauss as she traces the sizzling history and culture of a beloved Pennsylvania Dutch icon.</blockquote>
+</blockquote>
