@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1452121885"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51RiyMC44xL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Jenn Louis</p><p>Pages : 208 pages</p><p>Publisher : Chronicle Books 2015-03-24</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1452121885"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Pasta is the ultimate comfort food, and making it by hand is a favorite project for weekend cooks. From rising culinary star and 2012 Food & Wine Best New Chef Jenn Louis, this book includes more than 65 recipes for hand-shaped traditional pastas and dumplings, along with deeply satisfying sauces to mix and match. Louis shares her recipes and expertise in hand-forming beloved shapes such as gnocchi, orecchiette, gnudi, and spatzli as well as dozens of other regional pasta specialties appearing for the first time in an English-language cookbook. With photos of finished dishes and step-by-step shaping sequences, this beautiful book is perfect for DIY cooks and lovers of Italian food.</blockquote>
+</blockquote>
