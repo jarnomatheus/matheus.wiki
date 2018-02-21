@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1936493845"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51zCN3g8%2BkL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : </p><p>Pages : 336 pages</p><p>Publisher : America s Test Kitchen 2014-09-01</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1936493845"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">The ultimate plan-ahead cookbook that delivers on flavor Harried home cooks learned the hard way that the best possible way to maintain their mealtime sanity is to make things ahead. This stress-saving America s Test Kitchen cookbook collects 150 reliable recipes for make-ahead meals including everything from ready-to-serve entrees to braises to slow-cooked specialties to oven-ready casseroles and Sunday main meals. Another great addition to a popular cookbook series.</blockquote>
+</blockquote>
