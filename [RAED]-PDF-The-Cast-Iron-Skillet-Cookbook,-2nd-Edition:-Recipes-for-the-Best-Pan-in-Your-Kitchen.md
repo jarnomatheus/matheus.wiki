@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1570619050"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/61FxDuWb3gL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Sharon Kramis</p><p>Pages : 208 pages</p><p>Publisher : Sasquatch Books 2013-10-22</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1570619050"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">With 95 delicious recipes, this bestselling classic cookbook shows home cooks how the cast iron skillet is the best pan in their kitchen. Fusing new and traditional recipes and gathering farm-fresh produce and ingredients, mother-daughter team Sharon Kramis and Julie Kramis Hearne will show you how to make delicious food in this versatile skillet. Recipes include: Dungeness Crab Cakes with Tarragon Aioli; Dutch Baby (puffed pancake with lemon and powdered sugar); Grilled Prosciutto-Wrapped Radicchio; and Warm Pear Upside Down Cake. This collection of recipes invites all cooks to get reacquainted with the original gourmet cooking tool.</blockquote>
+</blockquote>
