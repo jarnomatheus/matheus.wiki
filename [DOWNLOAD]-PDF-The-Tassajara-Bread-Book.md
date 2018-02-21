@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1590308360"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51UG2sNo9qL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Edward Espe Brown</p><p>Pages : 192 pages</p><p>Publisher : Shambhala 2011-02-15</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1590308360"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">The Tassajara Bread Book has been a favorite among renowned chefs and novice bakers alike for more than thirty years. In this deluxe edition, the same gentle, clear instructions and wonderful recipes are presented in a new paperback format with an updated interior design. Deborah Madison, author of Vegetarian Cooking for Everyone, says, “This little book has long been a guide for those who want to bake but don’t know where to begin, as well as for those who want to go beyond and discover not just recipes, but bread making itself.??</blockquote>
+</blockquote>
