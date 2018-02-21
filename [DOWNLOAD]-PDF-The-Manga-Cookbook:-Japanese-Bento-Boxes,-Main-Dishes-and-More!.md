@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=4921205078"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51T8S6BBu8L.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : The Manga University Culinary Institute</p><p>Pages : 158 pages</p><p>Publisher : Japanime Co. Ltd. 2007-12-12</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=4921205078"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Reading manga sure can make a person hungry! Food appears frequently in Japanese comics, but what exactly is it that the characters are eating? Introducing The Manga Cookbook, an illustrated step-by-step guide to preparing simple Japanese dishes using ingredients found in every Western kitchen. Learn to identify and make the same things you see in all your favorite manga: authentic onigiri (rice balls), yakitori (skewered chicken), oshinko (pickled vegetables), udon (Japanese noodles), okonomiyaki (Japanese-style pizza) and many others! Includes sections on how to assemble bento boxed lunches and properly use chopsticks. Features original manga illustrations by Chihiro Hattori. Soon, you too can enjoy a meal fit for a manga character!</blockquote>
+</blockquote>
