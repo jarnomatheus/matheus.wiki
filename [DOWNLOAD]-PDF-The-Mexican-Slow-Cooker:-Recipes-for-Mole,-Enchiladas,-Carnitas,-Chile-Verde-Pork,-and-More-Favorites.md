@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1635611873"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/610utBundIL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : </p><p>Pages : 144 pages</p><p>Publisher : Ten Speed Press 2012-07-31</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1635611873"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">A collection of 55 fix it and forget it recipes for Mexican favorites from an award-winning Mexican cooking authority, in a stylish, engaging package. When acclaimed chef and cookbook author Deborah Schneider discovered that using her trusty slow cooker to make authentic Mexican recipes actually enhanced their flavor while dramatically reducing active cooking time, it was a revelation. Packed with Schneider s favorite south-of-the-border recipes such as Tortilla Soup, Zesty Shredded Beef (Barbacoa), famed Mole Negro, the best tamales she has ever made, and more, The Mexican Slow Cooker delivers sophisticated meals and complex flavors, all with the ease and convenience that have made slow cookers enormously popular.</blockquote>
+</blockquote>
