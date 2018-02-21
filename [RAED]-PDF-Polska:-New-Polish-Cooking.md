@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1849497265"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/615TMkvnUlL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Zuza Zak</p><p>Pages : 256 pages</p><p>Publisher : Quadrille Publishing 2016-09-06</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1849497265"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">This is a fresh new take on Polish cooking from young food writer Zuza Zak. The food of Poland has long been overlooked, but the time is right for a reinvention, with an estimated 10 million people of Polish descent living in the US. Zuza presents her contemporary take on Polish cuisine, with lavishly photographed recipes for snacks, party foods, soups, preserves, breads, fish, meat and poultry, salads, and desserts. She places Polish food within the context of the country s history and geography, and tracks how it has developed and adapted to Poland s ever-changing political and economic situation. Polska is a breath of fresh air.</blockquote>
+</blockquote>
