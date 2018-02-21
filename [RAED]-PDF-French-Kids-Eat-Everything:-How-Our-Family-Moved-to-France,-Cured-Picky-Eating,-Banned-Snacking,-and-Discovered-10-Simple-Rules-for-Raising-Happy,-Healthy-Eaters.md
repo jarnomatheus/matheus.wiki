@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=0062103296"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51074rSIRmL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Karen Le Billon</p><p>Pages : 320 pages</p><p>Publisher : William Morrow 2012-04-03</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=0062103296"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">French Kids Eat Everything is a wonderfully wry account of how Karen Le Billon was able to alter her children’s deep-rooted, decidedly unhealthy North American eating habits while they were all living in France.At once a memoir, a cookbook, a how-to handbook, and a delightful exploration of how the French manage to feed children without endless battles and struggles with pickiness, French Kids Eat Everything features recipes, practical tips, and ten easy-to-follow rules for raising happy and healthy young eaters—a sort of French Women Don’t Get Fat meetsFood Rules.</blockquote>
+</blockquote>
