@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1408846489"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51N9zWf3XTL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Paul Hollywood</p><p>Pages : 320 pages</p><p>Publisher : Bloomsbury USA 2014-12-09</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1408846489"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Winner of the 2015 Gourmand World Cookbook Award, Best Pastry CookbookFresh cherry cake, Plum bread, Baked Somerset Brie, Honey buns, Scottish oatcakes, Boxty pancakes . . . you don t get better than a traditional British bake. Join Paul Hollywood for a personal tour around the regions of Britain and discover the charming history of their finest baked delights. Paul will show you the secrets behind the recipes and how to create them in your own kitchen-and, in his inimitable style, he ll apply a signature twist. Rich with beautiful recipe photography, maps and illustrations, here is the ultimate collection of British bakes from the nation s favourite artisan baker.</blockquote>
+</blockquote>
