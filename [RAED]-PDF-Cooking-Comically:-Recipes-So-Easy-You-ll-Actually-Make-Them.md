@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=0399164049"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/61JcuHg5Q1L.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Tyler Capps</p><p>Pages : 192 pages</p><p>Publisher : TarcherPerigee 2013-10-01</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=0399164049"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">This is not your grandma’s cookbook. Cooking should be as much fun as reading a comic book. Recipes should be cheap and easy. And the food has to taste good. That’s where Cooking Comically comes in. Tyler Capps, the creator of recipes like 2 a.m. Chili that took the Internet by storm, offers up simple, tasty meals in a unique illustrated style that will engage all your senses. These dishes are as scrumptious to eat as they are easy to make. This collection includes all-time favorites and original recipes from Cooking Comically, including Sexy Pancakes, Bolognese for Days, Mash-Tatoes, Pulled Pork (aka Operation Man-Kitchen), and Damn Dirty Ape Bread. Perfect for those who can barely boil water but are tired of ramen and fast food. Stop slaving. Start cooking.</blockquote>
+</blockquote>
