@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=0718184513"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51PAkFVD3yL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Nadiya Hussain</p><p>Pages : 272 pages</p><p>Publisher : Penguin UK 2017-04-01</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=0718184513"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Having fallen in love with Nadiya and her outstanding bakes on Great British Bake Off, readers can now discover all her favorite recipes. With chapters ranging from "Lazy Sunday Mornings" to "Midnight Feasts," "Snacks and Sharing: to "Dessert for Dinner," there s a dish for any time of the day, for all of the family. She offers innovative twists on traditional classics and the perfect recipe for those staple meals and bakes, including Best Fish Finger Butty; Churros French Toast; Cod and Clementine Curry; Popcorn, White Chocolate and Peanut Slice; Za atar and Lemon Palmiers; Sour Cherry and Almond Bundt Cake; and Her Majesty s Cake.</blockquote>
+</blockquote>
