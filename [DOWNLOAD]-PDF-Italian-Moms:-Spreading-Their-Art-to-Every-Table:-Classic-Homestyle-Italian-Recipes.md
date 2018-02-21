@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1454927992"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/5159pFwA%2BNL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Elisa Costantini</p><p>Pages : 256 pages</p><p>Publisher : Sterling Epicure 2017-10-17</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1454927992"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Tried-and-true Italian food from a mom who knows what it means to cook from the heart. Prepare delicious Italian food for the people you love! In her debut cookbook, Elisa Costantini gathers recipes for the authentic dishes she has made for her own family and friends for years. These are meals that Elisa learned to cook as a child at home in the town of Abruzzo, and they range from Caprese Salad and Eggplant Mini Meatballs to Timballo, Scrippelle Mbuse, Braciole, and classic desserts like biscotti and Nutella Tart.Winner of the 2017 Reader’s Favorite® Award¡</blockquote>
+</blockquote>
