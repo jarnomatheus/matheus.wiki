@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1635615976"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/51ddJc-EXlL.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Rocco DiSpirito</p><p>Pages : 272 pages</p><p>Publisher : Ballantine Books 2010-03-02</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1635615976"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Fried chicken, macaroni and cheese, brownies, and 147 other favorite recipies under 350 calories. In this delectable cookbook, award-winning chef Rocco DiSpirito transforms America s favorite comfort foods into deliciously healthy dishes-all with zero bad carbs, zero bad fats, zero sugar, and maximum flavor. What s more, Rocco provides time-saving shortcuts, helpful personal advice, and nutritional breakdowns for each recipe from a board-certified nutritionist. So prepare your favorite foods without the guilt. Finally, a world-class chef has made healthy food taste great!</blockquote>
+</blockquote>
