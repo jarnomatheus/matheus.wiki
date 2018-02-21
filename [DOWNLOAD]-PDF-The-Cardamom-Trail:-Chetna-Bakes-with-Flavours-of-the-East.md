@@ -1,0 +1,7 @@
+<a href="http://themostbooks.club/?book=1784721298"><img height="200" src="https://images-na.ssl-images-amazon.com/images/I/61tMFg0s-5L.jpg" style="display:inline;margin:5px 10px 0px 0px;float:left" width="156"></a><blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="4">&nbsp;Book details&nbsp;</font></b>
+<p>Author : Chetna Makan</p><p>Pages : 240 pages</p><p>Publisher : Mitchell Beazley 2016-05-03</p><p>Language : English</p>&nbsp;
+<a href="http://themostbooks.club/?book=1784721298"><img height="46" src="http://newbook.space/mediahup.gif" width="200"></a>
+
+
+<blockquote style="margin:0 0 0 40px;border:none;padding:0px"><b><font size="5">Book Synopsis&nbsp;</font></b></blockquote><blockquote style="margin:0 0 0 40px;border:none;padding:0px">Chetna Makan is known for her unique recipes, which introduce colorful spices, aromatic herbs and other Indian ingredients into traditional Western baked favorites.Whether it s a sponge cake with a cardamom and coffee filling; puff pastry bites filled with fenugreek paneer; a swirly bread rolled with citrusy coriander, mint and green mango chutney; or a steamed strawberry pudding flavoured with cinnamon, Chetna s Indian influences will transform your baking from the familiar to the exotic, from the ordinary to the extraordinary.Discover rare but precious traditional bakes from India, as well as new spice-infused recipes. Delve into the history of Indian herbs and spices and learn how to match foods and flavors.</blockquote>
+</blockquote>
